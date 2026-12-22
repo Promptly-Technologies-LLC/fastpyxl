@@ -1,4 +1,4 @@
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 # package imports
 from fastpyxl.reader.excel import load_workbook

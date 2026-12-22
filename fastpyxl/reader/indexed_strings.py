@@ -1,4 +1,4 @@
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 """On-demand shared string table backed by a byte-offset index."""
 

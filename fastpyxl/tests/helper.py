@@ -1,4 +1,4 @@
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 # Python stdlib imports
 from lxml.doctestcompare import LXMLOutputChecker, PARSE_XML

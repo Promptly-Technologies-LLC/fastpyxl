@@ -1,4 +1,4 @@
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 """Tests for access='indexed' on-demand workbook reads (issue #75)."""
 

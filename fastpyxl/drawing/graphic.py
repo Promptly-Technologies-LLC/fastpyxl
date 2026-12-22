@@ -1,4 +1,4 @@
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 from fastpyxl.xml.constants import CHART_NS, DRAWING_NS, SHEET_DRAWING_NS
 from fastpyxl.typed_serialisable.excel import ExtensionList as OfficeArtExtensionList

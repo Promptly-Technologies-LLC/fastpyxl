@@ -1,4 +1,4 @@
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 from fastpyxl.compat.numbers import NUMPY
 from fastpyxl.xml import DEFUSEDXML, LXML

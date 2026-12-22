@@ -2,6 +2,24 @@
 
 <!-- version list -->
 
+## v1.1.1 (2026-12-22)
+
+### Bug Fixes
+
+- Restore upstream openpyxl copyright notices in LICENCE.rst and source headers
+  ([`606535c`](https://github.com/Promptly-Technologies-LLC/fastpyxl/commit/606535c7c0775a8b7383f672ecb3c6dbaefce935))
+
+### Chores
+
+- Require certifi>=2026.10.19
+  ([`dd32da3`](https://github.com/Promptly-Technologies-LLC/fastpyxl/commit/dd32da3453058d9a759a18e50fb4c7ca8cda52d3))
+
+### Continuous Integration
+
+- Pin Python 3.13 in release and conventional-commits workflows
+  ([`7c79a9f`](https://github.com/Promptly-Technologies-LLC/fastpyxl/commit/7c79a9fb04f878fc330f8eac4bc36cdac4d48ae7))
+
+
 ## v1.1.0 (2026-08-17)
 
 ### Continuous Integration

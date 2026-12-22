@@ -1,5 +1,5 @@
 
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 """
 Enclosing chart object. The various chart types are actually child objects.

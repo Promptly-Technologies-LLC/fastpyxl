@@ -1,5 +1,5 @@
 # coding=utf8
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 import pytest
 
 from fastpyxl.xml.functions import fromstring, tostring

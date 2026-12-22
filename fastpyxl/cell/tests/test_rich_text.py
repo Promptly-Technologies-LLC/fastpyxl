@@ -1,4 +1,4 @@
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 from fastpyxl.cell.rich_text import TextBlock, CellRichText
 from fastpyxl.cell.text import InlineFont

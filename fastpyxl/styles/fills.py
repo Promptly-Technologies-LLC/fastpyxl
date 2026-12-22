@@ -1,5 +1,5 @@
 
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 from fastpyxl.compat import safe_string
 from fastpyxl.typed_serialisable.base import Serialisable

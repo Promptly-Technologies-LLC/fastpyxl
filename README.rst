@@ -128,4 +128,4 @@ the openpyxl contributors whose work this project builds upon.
 License
 -------
 
-MIT. See `LICENSE <LICENSE>`_ for details.
+MIT. See `LICENCE.rst <LICENCE.rst>`_ for details.

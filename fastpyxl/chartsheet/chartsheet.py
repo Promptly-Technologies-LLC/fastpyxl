@@ -1,4 +1,4 @@
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 
 from fastpyxl.typed_serialisable.excel import ExtensionList

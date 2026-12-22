@@ -1,4 +1,4 @@
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 import re
 from fastpyxl.utils import quote_sheetname, absolute_coordinate

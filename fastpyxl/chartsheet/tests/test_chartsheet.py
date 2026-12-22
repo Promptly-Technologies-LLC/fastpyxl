@@ -1,4 +1,4 @@
-# Copyright (c) 2010-2024 fastpyxl
+# Copyright (c) 2010-2024 openpyxl
 
 from fastpyxl.worksheet.drawing import Drawing
 from fastpyxl.worksheet.page import PageMargins

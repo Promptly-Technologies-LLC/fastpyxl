@@ -26,14 +26,14 @@ jobs:
 
       - uses: actions/setup-python@v5
         with:
-          python-version-file: "pyproject.toml"
+          python-version: "3.13"
 
       - name: Check PR title
         env:
           PR_TITLE: ${{ github.event.pull_request.title }}
-        run: uv run python -m devtools.conventional_commits --subject "$PR_TITLE"
+        run: uv run --no-project python -m devtools.conventional_commits --subject "$PR_TITLE"
 
       - name: Check commit subjects
         run: |
-          uv run python -m devtools.conventional_commits \
+          uv run --no-project python -m devtools.conventional_commits \
             --git-range "origin/${{ github.base_ref }}..${{ github.event.pull_request.head.sha }}"
